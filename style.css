@@ -1,0 +1,8 @@
+:root{--bakelite:#2a1c17;--panel:#3c2a21;--cream:#f0e4c4;--brass:#b99350;--red:#e03a22;--ivory:#ede6d4}
+*{box-sizing:border-box}body{margin:0;background:var(--bakelite);color:var(--ivory);font:400 18px/1.6 "American Typewriter","Courier Prime",Courier,serif}
+main{max-width:640px;margin:0 auto;padding:36px 22px 30px}
+h1,h2{font-family:"DIN Condensed","Roboto Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05}
+h1{font-size:clamp(2.6rem,12vw,4.4rem);margin:.3em 0}h2{font-size:1.8rem;margin:1.6em 0 .3em;color:var(--brass)}
+a{color:var(--cream)}footer{margin-top:3em;font-size:.85rem;opacity:.8}
+.icon{width:132px;height:132px;border-radius:30px;display:block}
+.slip{display:inline-block;background:var(--cream);color:#21170f;padding:6px 14px;border-radius:3px;transform:rotate(-1.5deg)}
